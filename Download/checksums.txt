@@ -1,2 +1,2 @@
-Realm.xcframework@27.1.spm.zip c423db8bbe16759e1073b7bb3a64b21601a87d6ffb494c888e876b5052b2196a
-RealmSwift.xcframework@27.1.spm.zip de58dcb01b6aa782088292aad4852ce57d88b0f5b5fe113a61dcc1925719d72f
+Realm.xcframework@27.2.spm.zip f86fd5ed832efe4022d8232aae54630f6715c42297cf9c958af47420757d06c8
+RealmSwift.xcframework@27.2.spm.zip 6013f427a93b786de40ea41b981ec88f470db1d1da46819c32cbae80608136c8
